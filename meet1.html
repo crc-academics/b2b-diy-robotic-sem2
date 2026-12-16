@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Session 1 · 6V Team Power Rail</title>
+<link rel="icon" href="logo-crc.png" type="image/png">
 <meta name="claude:search" content="Slide deck kelas robotika Session 1 Semester 2 tentang power rail 6V di breadboard, battery holder 4xAA, kabel jumper, LED, resistor, active buzzer, switch dan push button. Presentasi 16:9 bergaya template Code & Robo Champs dengan judul biru, aksen oranye dan hijau, digeser dengan tombol atau panah keyboard.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,8 +26,10 @@ body{margin:0;background:var(--page);font-family:Poppins,system-ui,sans-serif;ov
 .tri{width:14cqw;aspect-ratio:1.15;background:var(--green);clip-path:polygon(50% 0,100% 100%,0 100%)}
 .ring{width:22cqw;aspect-ratio:1;border-radius:50%;border:2.2cqw solid var(--sky);opacity:.55}
 .dot{width:2.2cqw;aspect-ratio:1;border-radius:50%;background:var(--navy)}
-.badge{left:3.2cqw;top:3cqw;background:var(--navy);color:#fff;font-weight:800;font-size:1.5cqw;padding:.5cqw 1cqw;border-radius:.8cqw;letter-spacing:.02em}
-.badge b{color:var(--orange)}
+.logo{left:3.2cqw;top:1.6cqw;width:8.6cqw;height:auto;object-fit:contain;pointer-events:none;filter:drop-shadow(0 .2cqw .5cqw #0b539414)}
+.logo.cover{left:6cqw;top:1.8cqw;width:11cqw}
+.logo.sec{left:6cqw;top:2.6cqw;width:11.6cqw}
+.logo.corner{left:3.8cqw;top:2.4cqw;width:10.5cqw}
 /* header */
 .ttl{left:13cqw;top:2.2cqw;right:13cqw;background:#fff;padding:.4cqw 1.6cqw;border-radius:1cqw;font-weight:700;font-size:3.6cqw;line-height:1.15;margin:0}
 .num{right:3.2cqw;top:2.4cqw;width:6.4cqw;aspect-ratio:1;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.6cqw;text-align:center;line-height:1}
@@ -80,7 +83,7 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
   <div class="hex" style="right:18cqw;top:35cqw;width:16cqw"></div>
   <div class="tri" style="right:3cqw;top:33cqw;width:15cqw"></div>
   <div class="dot" style="right:34cqw;top:12cqw"></div>
-  <div class="badge">Code <b>&amp;</b> Robo Champs</div>
+  <img class="logo cover" src="logo-crc.png" alt="Code &amp; Robo Champs">
   <svg style="right:7cqw;top:9cqw;width:30cqw" viewBox="0 0 300 220" aria-hidden="true">
     <rect x="20" y="40" width="260" height="150" rx="10" fill="#fff" stroke="#0b5394" stroke-width="4"/>
     <rect x="34" y="52" width="232" height="10" rx="5" fill="#e53935" opacity=".85"/><rect x="34" y="68" width="232" height="10" rx="5" fill="#0b5394" opacity=".85"/>
@@ -102,7 +105,7 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
 
 <!-- 2 MISI HARI INI -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Hari ini kita belajar apa?</h2><div class="num">S1</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Hari ini kita belajar apa?</h2><div class="num">S1</div>
   <div class="hex" style="right:-3cqw;bottom:-2cqw;width:10cqw"></div>
   <div class="body c3" style="bottom:9cqw">
     <div class="step"><div class="n">1</div><h3>Bikin jalur listrik 6V</h3><p>Pasang 4 baterai AA dan sambungkan ke jalur <b style="color:var(--red)">+</b> dan <b style="color:var(--navy)">−</b> breadboard, lengkap dengan saklar ON/OFF.</p></div>
@@ -117,13 +120,14 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
   <div class="ring" style="left:-6cqw;bottom:-8cqw"></div>
   <div class="hex" style="right:22cqw;top:6cqw;width:7cqw"></div>
   <div class="tri" style="right:6cqw;bottom:6cqw;width:12cqw"></div>
+  <img class="logo corner" src="logo-crc.png" alt="Code &amp; Robo Champs">
   <h2 class="secT" style="left:20cqw;top:20cqw;width:60cqw;text-align:center;font-size:7cqw">PRE-TEST</h2>
   <p class="secS" style="left:20cqw;width:60cqw;text-align:center">Kerjakan sendiri, santai saja. Ini bukan ujian, cuma buat tahu titik awal kalian.</p>
 </div></section>
 
 <!-- 4 TUJUAN -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Tujuan belajar hari ini</h2><div class="num">S1</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Tujuan belajar hari ini</h2><div class="num">S1</div>
   <div class="tri" style="right:-2cqw;bottom:-2cqw;width:11cqw"></div>
   <div class="body split">
     <div class="col"><div class="pill">Setelah sesi ini, kalian bisa…</div>
@@ -146,7 +150,7 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
 
 <!-- 5 KOMPONEN -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Cek komponen tim kalian</h2><div class="num">S1</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Cek komponen tim kalian</h2><div class="num">S1</div>
   <div class="body c4" style="grid-template-rows:repeat(2,minmax(0,1fr));bottom:9cqw;gap:1.4cqw">
     <div class="step" style="align-items:center;text-align:center"><svg viewBox="0 0 120 70" style="height:7cqw"><rect x="6" y="10" width="108" height="50" rx="6" fill="#222"/><g fill="#33ab68"><rect x="12" y="16" width="22" height="38" rx="4"/><rect x="38" y="16" width="22" height="38" rx="4"/><rect x="64" y="16" width="22" height="38" rx="4"/><rect x="90" y="16" width="20" height="38" rx="4"/></g><path fill="none" d="M114 25 h6 M114 45 h6" stroke="#e53935" stroke-width="3"/></svg><h3>Battery holder 4×AA</h3><p>Baru, dari kit Sem 2</p></div>
     <div class="step" style="align-items:center;text-align:center"><svg viewBox="0 0 120 70" style="height:7cqw"><path d="M10 20 C 50 0, 70 70, 110 50" stroke="#f56635" stroke-width="5" fill="none"/><rect x="2" y="14" width="14" height="12" rx="2" fill="#333"/><rect x="104" y="44" width="14" height="12" rx="2" fill="#333"/><path fill="none" d="M118 50 h-0" stroke="#999" stroke-width="3"/><path d="M0 20 h-0"/></svg><h3>Jumper male-female</h3><p>10 kabel, baru</p></div>
@@ -165,14 +169,14 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
   <div class="ring" style="right:4cqw;top:6cqw;width:26cqw"></div>
   <div class="hex" style="right:14cqw;top:18cqw;width:14cqw"></div>
   <div class="tri" style="right:2cqw;bottom:-1cqw;width:16cqw"></div>
-  <div class="badge">CRC</div>
+  <img class="logo sec" src="logo-crc.png" alt="Code &amp; Robo Champs">
   <h2 class="secT">Babak 1:<br>Power Rail 6V</h2>
   <p class="secS">Bikin "jalan tol" listrik di breadboard</p>
 </div></section>
 
 <!-- 7 KENAPA 6V -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Dari mana angka 6V?</h2><div class="num">B1</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Dari mana angka 6V?</h2><div class="num">B1</div>
   <div class="body split">
     <div class="fig"><svg viewBox="0 0 420 240" aria-label="Empat baterai 1,5V disusun seri menjadi 6V">
       <g font-weight="700" font-size="15" text-anchor="middle">
@@ -193,7 +197,7 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
 
 <!-- 8 BREADBOARD -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Kenalan lagi dengan breadboard</h2><div class="num">B1</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Kenalan lagi dengan breadboard</h2><div class="num">B1</div>
   <div class="body split">
     <div class="fig"><svg viewBox="0 0 420 260" aria-label="Breadboard: jalur power rail horizontal dan jalur komponen vertikal">
       <rect x="10" y="10" width="400" height="240" rx="12" fill="#fff" stroke="#0b5394" stroke-width="3"/>
@@ -224,7 +228,7 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
 
 <!-- 9 LANGKAH POWER RAIL -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Langkah 1: Pasang power rail 6V</h2><div class="num">B1</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Langkah 1: Pasang power rail 6V</h2><div class="num">B1</div>
   <div class="body c4" style="bottom:9cqw">
     <div class="step"><div class="n">1</div><h3>Isi baterai</h3><p>Masukkan 4 baterai AA. Ikuti tanda + dan − di dalam holder.</p></div>
     <div class="step"><div class="n">2</div><h3>Pasang switch</h3><p>Sisipkan switch ON/OFF di kabel <b style="color:var(--red)">merah</b>, antara baterai dan breadboard.</p></div>
@@ -236,7 +240,7 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
 
 <!-- 10 SAFETY -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Aturan aman main listrik</h2><div class="num">B1</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Aturan aman main listrik</h2><div class="num">B1</div>
   <div class="tri" style="right:-2cqw;bottom:-2cqw;width:12cqw"></div>
   <div class="body c3">
     <div class="col"><div class="pill" style="background:#e53935">Jangan korsleting</div><div class="card">Jangan pernah menyambung jalur <b>+</b> langsung ke jalur <b>−</b> tanpa komponen di tengahnya. Baterai bisa panas.</div></div>
@@ -250,14 +254,14 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
   <div class="ring" style="right:4cqw;top:6cqw;width:26cqw"></div>
   <div class="hex" style="right:14cqw;top:18cqw;width:14cqw"></div>
   <div class="tri" style="right:2cqw;bottom:-1cqw;width:16cqw"></div>
-  <div class="badge">CRC</div>
+  <img class="logo sec" src="logo-crc.png" alt="Code &amp; Robo Champs">
   <h2 class="secT">Babak 2:<br>Multi-Output</h2>
   <p class="secS">Satu sumber listrik, lampu dan bunyi menyala bareng</p>
 </div></section>
 
 <!-- 12 JUMPER -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Dua jenis kabel jumper</h2><div class="num">B2</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Dua jenis kabel jumper</h2><div class="num">B2</div>
   <div class="body c2">
     <div class="col"><div class="pill">Male-Male (M-M)</div>
       <div class="fig" style="height:13cqw;flex:none"><svg viewBox="0 0 300 80"><path d="M40 40 C 110 0, 190 80, 260 40" stroke="#0b5394" stroke-width="7" fill="none"/><rect x="18" y="32" width="26" height="16" rx="3" fill="#333"/><rect x="4" y="38" width="14" height="4" fill="#bbb"/><rect x="256" y="32" width="26" height="16" rx="3" fill="#333"/><rect x="282" y="38" width="14" height="4" fill="#bbb"/></svg></div>
@@ -270,7 +274,7 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
 
 <!-- 13 LED -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Output 1: LED + resistor 220Ω</h2><div class="num">B2</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Output 1: LED + resistor 220Ω</h2><div class="num">B2</div>
   <div class="body split">
     <div class="fig"><svg viewBox="0 0 420 250" aria-label="Rangkaian rail plus ke resistor ke LED ke rail minus">
       <rect x="20" y="20" width="380" height="20" rx="6" fill="#fdecea"/><path fill="none" d="M30 30 h360" stroke="#e53935" stroke-width="3"/>
@@ -291,7 +295,7 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
 
 <!-- 14 BUZZER + PARALEL -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Output 2: Buzzer, dipasang paralel</h2><div class="num">B2</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Output 2: Buzzer, dipasang paralel</h2><div class="num">B2</div>
   <div class="body split">
     <div class="fig"><svg viewBox="0 0 420 250" aria-label="LED dan buzzer dipasang paralel di antara rail plus dan minus">
       <rect x="20" y="20" width="380" height="20" rx="6" fill="#fdecea"/><path fill="none" d="M30 30 h360" stroke="#e53935" stroke-width="3"/>
@@ -313,14 +317,14 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
   <div class="ring" style="right:4cqw;top:6cqw;width:26cqw"></div>
   <div class="hex" style="right:14cqw;top:18cqw;width:14cqw"></div>
   <div class="tri" style="right:2cqw;bottom:-1cqw;width:16cqw"></div>
-  <div class="badge">CRC</div>
+  <img class="logo sec" src="logo-crc.png" alt="Code &amp; Robo Champs">
   <h2 class="secT">Babak 3:<br>Kontrol &amp; Troubleshoot</h2>
   <p class="secS">Kita yang menentukan kapan lampu dan bunyi menyala</p>
 </div></section>
 
 <!-- 16 BUTTON VS SWITCH -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Push button vs switch</h2><div class="num">B3</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Push button vs switch</h2><div class="num">B3</div>
   <div class="body c2">
     <div class="col"><div class="pill">Push button</div>
       <div class="fig" style="height:12cqw;flex:none"><svg viewBox="0 0 300 90"><rect x="110" y="20" width="60" height="60" rx="6" fill="#333"/><circle cx="140" cy="50" r="18" fill="#888"/><path fill="none" d="M110 30 h-30 M110 70 h-30 M170 30 h30 M170 70 h30" stroke="#999" stroke-width="4"/><text x="240" y="56" fill="#0b5394" font-weight="700" font-size="16">ditekan = ON</text></svg></div>
@@ -334,7 +338,7 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
 
 <!-- 17 TANTANGAN -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Tantangan tim: 3 level</h2><div class="num">B3</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Tantangan tim: 3 level</h2><div class="num">B3</div>
   <div class="body" style="align-content:start;bottom:9cqw">
     <table>
       <thead><tr><th>Level</th><th>Misi</th><th>Berhasil kalau…</th></tr></thead>
@@ -350,7 +354,7 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
 
 <!-- 18 TROUBLESHOOT -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Tidak menyala? Cek 5 hal ini</h2><div class="num">B3</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Tidak menyala? Cek 5 hal ini</h2><div class="num">B3</div>
   <div class="body split">
     <div class="col"><div class="pill" style="background:#e53935">Daftar cek detektif listrik</div>
       <div class="card"><ol>
@@ -367,7 +371,7 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
 
 <!-- 19 RAPIKAN -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Matikan dan rapikan</h2><div class="num">S1</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Matikan dan rapikan</h2><div class="num">S1</div>
   <div class="body c4" style="bottom:9cqw">
     <div class="step"><div class="n">1</div><h3>OFF</h3><p>Matikan switch, lalu keluarkan baterai dari holder.</p></div>
     <div class="step"><div class="n">2</div><h3>Cabut</h3><p>Cabut LED, resistor, buzzer, dan tombol pelan-pelan supaya kakinya tidak bengkok.</p></div>
@@ -379,7 +383,7 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
 
 <!-- 20 RECAP -->
 <section class="slot"><div class="s">
-  <div class="badge">CRC</div><h2 class="ttl">Hari ini kita sudah bisa…</h2><div class="num">S1</div>
+  <img class="logo" src="logo-crc.png" alt="CRC"><h2 class="ttl">Hari ini kita sudah bisa…</h2><div class="num">S1</div>
   <div class="body c3" style="bottom:9cqw">
     <div class="col"><div class="pill">Daya</div><div class="card">Membuat power rail <b>6V</b> dari 4 baterai AA dan saklar ON/OFF.</div></div>
     <div class="col"><div class="pill o">Output</div><div class="card">Menyalakan LED dan buzzer <b>paralel</b> dengan kabel jumper M-M dan M-F.</div></div>
@@ -394,6 +398,7 @@ td{background:#fff}td:first-child{border-radius:.8cqw 0 0 .8cqw;font-weight:700;
   <div class="hex" style="left:30cqw;top:36cqw;width:14cqw"></div>
   <div class="tri" style="right:-2cqw;bottom:-2cqw;width:22cqw"></div>
   <div class="dot" style="left:42cqw;top:6cqw;width:3cqw"></div>
+  <img class="logo corner" src="logo-crc.png" alt="Code &amp; Robo Champs">
   <h2 class="secT" style="left:12cqw;top:18cqw;width:66cqw;text-align:center;font-size:7cqw">Terima Kasih</h2>
   <p class="secS" style="left:12cqw;top:34cqw;width:66cqw;text-align:center;color:var(--navy)">Sampai jumpa di Session 2!</p>
 </div></section>
